@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body style="background-color: #121212; color: #e0e0e0;">
+
+  <script>
+
+
+// 1. Write a function called add7 that takes one number and returns that number + 7.
+// add7(10) should return 17
+  function add7(n){
+    return n + 7
+  }
+  add7(10);
+  console.log(add7(10));
+
+
+// 2. Write a function called multiply that takes 2 numbers and returns their product.
+// multiply(3, 2) should return 6
+  function multiply(a,b){
+    return a*b
+  }
+  multiply(3,2);
+  console.log(multiply(3,2));
+
+
+// 3. Write a function called capitalize that takes a string and returns that string with only the first letter capitalized. Make sure that it can take strings that are lowercase, UPPERCASE or BoTh.
+// capitalize("abcd") should return "Abcd"
+// capitalize("ABCD") should return "Abcd"
+// capitalize("aBcD") should return "Abcd"
+
+
+ function capitalize(word){
+  if (word === "") return "";
+  const fullLow = word.toLowerCase();
+  const firstChar = fullLow[0];
+  const firstCharCAPP = firstChar.toUpperCase();
+  const OtherChars = fullLow.slice(1);
+  const final = firstCharCAPP + OtherChars;
+  return final;
+} 
+console.log(capitalize("a"));
+
+
+// 4. Write a function called lastLetter that takes a string and returns the very last letter of that string:
+// lastLetter("abcd") should return "d"
+
+function lastLetter(word){
+  const result = word.slice(-1);
+  return result ;
+}
+console.log(lastLetter("a"));
+
+
+  </script>
+
+</body>
+</html>
